@@ -1,0 +1,15 @@
+{
+  "appId": "com.planetexplorer.game",
+  "appName": "Planet Explorer",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "",
+      "keystoreAlias": ""
+    }
+  }
+}
